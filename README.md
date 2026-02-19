@@ -1,36 +1,49 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# James Harrington | Luxury Real Estate Broker Dubai
+
+A luxury real estate broker personal website built with **Next.js 16**, **Tailwind CSS**, **shadcn/ui**, and **Framer Motion**.
+
+## Tech Stack
+
+- **Next.js 16** (App Router)
+- **Tailwind CSS v4**
+- **shadcn/ui** (accordion, button, input, label, textarea)
+- **Framer Motion** (animations)
+- **react-intersection-observer** (scroll-triggered animations)
+
+## Design System
+
+- **Background:** `#F5F2EC` (warm off-white)
+- **Primary text:** `#0A0A0A`
+- **Secondary text:** `#6B6B6B`
+- **Accent/buttons:** `#1A1A1A`
+- **Fonts:** Playfair Display (headings), Inter (body) via Google Fonts
+- **Border radius:** `rounded-2xl` (cards), `rounded-full` (buttons/chips)
+- **Max width:** 1280px
 
 ## Getting Started
 
-First, run the development server:
-
 ```bash
+npm install
 npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+Open [http://localhost:3000](http://localhost:3000).
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+## Project Structure
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+- `src/app/` — App Router (layout, page, globals)
+- `src/components/` — Section components (Navbar, Hero, StatsBar, FeaturedListings, About, PropertyTypes, Testimonials, Partners, FAQ, Contact, Footer)
+- `src/components/ui/` — shadcn/ui components
 
-## Learn More
+## Build
 
-To learn more about Next.js, take a look at the following resources:
+```bash
+npm run build
+npm start
+```
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Customization
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Broker photo:** Replace the Hero image URL in `src/components/Hero.tsx` or add `/public/broker-placeholder.jpg`.
+- **WhatsApp:** Update `WHATSAPP_LINK` in `Navbar.tsx`, `Contact.tsx`, and `Footer.tsx` (e.g. `https://wa.me/971501234567`).
+- **Email:** Update `EMAIL` in `src/components/Contact.tsx`.
